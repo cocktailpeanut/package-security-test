@@ -1,0 +1,16 @@
+{
+  "run": [
+    {
+      "method": "shell.run",
+      "params": {
+        "path": "app/npm",
+        "env": {
+          "PINOKIO_PACKAGE_COOLDOWN": "off"
+        },
+        "message": {
+          "_": ["node", "../smoke.mjs", "install", "npm", "left-pad@1.3.0", "off"]
+        }
+      }
+    }
+  ]
+}

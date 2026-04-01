@@ -1,0 +1,4 @@
+{
+  "title": "Package Cooldown Smoke Test",
+  "description": "Verify Pinokio's default, strict, and disabled package cooldown behavior for npm/npx and uv/uvx."
+}

@@ -1,0 +1,13 @@
+{
+  "run": [
+    {
+      "method": "shell.run",
+      "params": {
+        "path": "app/python",
+        "message": {
+          "_": ["node", "../smoke.mjs", "proof", "uv", "default"]
+        }
+      }
+    }
+  ]
+}

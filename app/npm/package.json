@@ -1,0 +1,6 @@
+{
+  "name": "package-cooldown-smoke-test",
+  "private": true,
+  "version": "1.0.0",
+  "description": "npm workspace for Pinokio package cooldown smoke tests"
+}

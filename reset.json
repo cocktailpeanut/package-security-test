@@ -1,0 +1,19 @@
+{
+  "run": [
+    {
+      "method": "shell.run",
+      "params": {
+        "path": "app",
+        "message": {
+          "_": ["node", "reset.mjs"]
+        }
+      }
+    },
+    {
+      "method": "fs.rm",
+      "params": {
+        "path": "app/.pinokio-installed.json"
+      }
+    }
+  ]
+}

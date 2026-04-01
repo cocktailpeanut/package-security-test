@@ -1,0 +1,25 @@
+# Pinokio runtime state
+cache/
+logs/
+ENVIRONMENT
+app/.pinokio-installed.json
+
+# Generated package-manager state
+app/npm/node_modules/
+app/npm/package-lock.json
+app/npm/.npm-cache/
+app/python/env/
+app/python/.uv-cache/
+
+# Local AI/editor helper files
+.clinerules
+.cursorrules
+.geminiignore
+.windsurfrules
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+QWEN.md
+
+# OS/editor noise
+.DS_Store

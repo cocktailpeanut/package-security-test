@@ -1,0 +1,16 @@
+{
+  "run": [
+    {
+      "method": "shell.run",
+      "params": {
+        "path": "app/npm",
+        "env": {
+          "PINOKIO_PACKAGE_COOLDOWN": "10000d"
+        },
+        "message": {
+          "_": ["node", "../smoke.mjs", "run", "npx", "cowsay", "strict", "hello"]
+        }
+      }
+    }
+  ]
+}

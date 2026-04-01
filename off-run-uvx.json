@@ -1,0 +1,16 @@
+{
+  "run": [
+    {
+      "method": "shell.run",
+      "params": {
+        "path": "app/python",
+        "env": {
+          "PINOKIO_PACKAGE_COOLDOWN": "off"
+        },
+        "message": {
+          "_": ["node", "../smoke.mjs", "run", "uvx", "pycowsay", "off", "hello"]
+        }
+      }
+    }
+  ]
+}
